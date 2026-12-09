@@ -1,0 +1,53 @@
+/*
+ * Footer
+ */
+footer {
+  background-color: var(--theme-color-secondary);
+  display: flex;
+  color: #ffffff;
+}
+
+footer .footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem 1.5rem;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #cccccc;
+}
+
+.footer-logo {
+  font-family: var(--k-font-gothic);
+  font-size: 3rem;
+  line-height: 1;
+}
+
+#menu-footer a {
+  text-decoration: underline;
+  font-size: 0.9rem;
+}
+
+@media (min-width: 768px) {
+  footer .footer-content {
+    flex-direction: row;
+    gap: 2rem;
+    text-align: left;
+  }
+
+  footer p,
+  #menu-footer a {
+    font-size: 1rem;
+  }
+}
+
+/* quest pages have no footer, like in the Figma design */
+.k-quest-page .site-footer {
+  display: none;
+}

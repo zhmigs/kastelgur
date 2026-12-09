@@ -1,0 +1,41 @@
+/*
+ * Menus
+ * The hamburger button from the starter theme is hidden: like in the
+ * Figma design, the 3 menu words stay visible on phones too.
+ */
+.menu-toggle {
+  display: none;
+}
+
+#site-navigation .main-menu,
+#menu-footer {
+  list-style: none;
+  display: flex;
+  padding: 0;
+  margin: 0;
+  gap: 3rem;
+}
+
+#site-navigation .main-menu {
+  font-size: 1.5rem;
+}
+
+#site-navigation .main-menu li a:hover,
+#menu-footer li a:hover {
+  color: var(--theme-color-primary);
+  transition: color 0.3s ease-in-out;
+}
+
+/* underline the page you are on */
+#site-navigation .main-menu .current-menu-item > a,
+#site-navigation .main-menu .current_page_item > a {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+@media (max-width: 767px) {
+  #site-navigation .main-menu {
+    font-size: 1.125rem;
+    gap: 2rem;
+  }
+}

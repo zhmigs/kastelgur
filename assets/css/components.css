@@ -1,0 +1,263 @@
+/*
+ * Components
+ */
+.intro-image {
+  display: block;
+}
+
+/*** Button ***/
+
+.btn-primary,
+.btn-secondary {
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.5rem;
+}
+
+.btn-primary {
+  background-color: var(--theme-color-primary);
+  color: white;
+}
+
+.btn-secondary {
+  background-color: var(--theme-color-secondary);
+  color: white;
+}
+
+
+/*** Image Slider ***/
+
+.projecttheme-image-slider .carousel-inner {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.projecttheme-image-slider .carousel-item,
+.projecttheme-image-slider .carousel-item img {
+  height: 100%;
+}
+
+.projecttheme-image-slider .carousel-item img {
+  object-fit: cover;
+}
+
+/* =========================================================
+ * KASTELGUR COMPONENTS
+ * ========================================================= */
+
+/*** Choice button (black outline, gothic font) ***/
+.k-btn {
+  display: inline-block;
+  min-width: 12rem;
+  padding: 0.35em 1.4em;
+  border: 5px solid #000;
+  border-radius: 999px;
+  background: #fff;
+  color: #000;
+  font-family: var(--k-font-gothic);
+  font-size: 2.5rem;
+  line-height: 1.2;
+  text-align: center;
+  transition: var(--theme-transition);
+}
+
+.k-btn:hover,
+.k-btn:focus-visible {
+  background: #000;
+  color: #fff;
+}
+
+/*** Story card (quest pages) ***/
+.k-card {
+  background: #fff;
+  border: var(--k-border);
+  border-radius: var(--k-radius-card);
+  box-shadow: var(--k-shadow);
+  padding: 3.5rem 2.5rem;
+  text-align: center;
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+/*** Try-again counter ***/
+.k-counter {
+  font-family: var(--k-font-gothic);
+  font-size: 2em;
+  color: var(--theme-color-primary);
+}
+
+/*** Map with "?" markers ***/
+.k-map {
+  position: relative;
+  max-width: 1728px;
+  margin-inline: auto;
+}
+
+.k-map-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.k-marker {
+  position: absolute;
+  width: 56px;
+  height: 56px;
+  margin: -28px 0 0 -28px;
+  padding: 0;
+  border: 5px solid #000;
+  border-radius: 50%;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+  font-family: var(--k-font-gothic);
+  font-size: 40px;
+  line-height: 1;
+}
+
+.k-pop {
+  display: none;
+  position: absolute;
+  top: -12px;
+  left: 76px;
+  z-index: 10;
+  width: 420px;
+  padding: 24px 28px;
+  background: #fff;
+  border: var(--k-border-thin);
+  border-radius: 36px;
+  box-shadow: var(--k-shadow-small);
+  font-family: var(--k-font-body);
+  font-size: 1.1rem;
+  line-height: 1.4;
+  text-align: left;
+  cursor: default;
+}
+
+.k-marker--left .k-pop {
+  left: auto;
+  right: 76px;
+}
+
+.k-pop strong {
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--k-font-gothic);
+  font-size: 2.4rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.k-pop small {
+  display: none;
+  margin-top: 8px;
+  color: #777;
+  font-size: 0.8rem;
+}
+
+.k-marker:hover .k-pop,
+.k-marker.is-open .k-pop {
+  display: block;
+}
+
+/*** Heroes: hover = bow, click/tap = action pose + description ***/
+.k-hero {
+  width: min(540px, 80vw);
+  margin: 0 auto 5rem;
+  text-align: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.k-hero-images {
+  position: relative;
+}
+
+.k-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 0.25s ease;
+}
+
+.k-hero .k-bow,
+.k-hero .k-action {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.k-hero:hover .k-default { opacity: 0; }
+.k-hero:hover .k-bow { opacity: 1; }
+
+.k-hero.is-open .k-default,
+.k-hero.is-open .k-bow { opacity: 0; }
+.k-hero.is-open .k-action { opacity: 1; }
+
+.k-hero-name {
+  display: block;
+  font-family: var(--k-font-gothic);
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 1.1;
+}
+
+.k-desc {
+  display: block;
+  max-width: 540px;
+  margin: 0.5rem auto 0;
+  font-size: 1.2rem;
+  line-height: 1.4;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.k-hero.is-open .k-desc {
+  opacity: 1;
+}
+
+/*** Phones ***/
+@media (max-width: 767px) {
+  .k-btn {
+    min-width: 8.5rem;
+    font-size: 1.5rem;
+    border-width: 3px;
+  }
+
+  .k-card {
+    border-width: 4px;
+    border-radius: 48px;
+    box-shadow: var(--k-shadow-small);
+    padding: 2.25rem 1.25rem;
+  }
+
+  .k-marker {
+    width: 32px;
+    height: 32px;
+    margin: -16px 0 0 -16px;
+    border-width: 3px;
+    font-size: 24px;
+  }
+
+  /* on phones the popup sits in the middle of the screen */
+  .k-marker:hover .k-pop { display: none; }
+  .k-marker.is-open .k-pop { display: block; }
+
+  .k-pop,
+  .k-marker--left .k-pop {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    width: 270px;
+    transform: translate(-50%, -50%);
+    padding: 18px 20px;
+    border-width: 3px;
+    border-radius: 28px;
+    font-size: 0.9rem;
+  }
+
+  .k-pop strong { font-size: 1.75rem; }
+  .k-pop small { display: block; }
+
+  .k-hero { width: min(300px, 80vw); margin-bottom: 3rem; }
+  .k-desc { font-size: 0.95rem; }
+}

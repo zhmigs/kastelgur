@@ -1,0 +1,170 @@
+/*
+ * Pages
+ *
+ * Add page-specific theme styles here.
+ */
+
+/* =========================================================
+ * KASTELGUR PAGES
+ * ========================================================= */
+
+/*** Main page ***/
+.k-intro {
+  max-width: 1150px;
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+  font-size: 2rem;
+  line-height: 1.45;
+}
+
+.k-intro .k-counter-line {
+  margin: 2rem 0 1.5rem;
+}
+
+.k-about {
+  max-width: 1150px;
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+.k-about h2 {
+  font-size: clamp(3rem, 7vw, 7.5rem);
+  margin-bottom: 1.5rem;
+}
+
+.k-about p {
+  font-size: 1.75rem;
+  line-height: 1.4;
+}
+
+/*** Characters ***/
+.k-page-intro {
+  max-width: 1150px;
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+  font-size: 2rem;
+}
+
+.k-heroes {
+  padding-bottom: 4rem;
+}
+
+/*** Quest pages: card in the middle of the screen ***/
+.k-quest {
+  min-height: calc(100vh - 220px);
+  display: flex;
+  align-items: center;
+}
+
+.k-quest-inner {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+  text-align: center;
+}
+
+.k-quest-intro {
+  font-size: clamp(1.75rem, 4vw, 3.5rem);
+  margin-bottom: 2rem;
+}
+
+.k-card-text {
+  font-size: clamp(1.4rem, 3vw, 2.4rem);
+  line-height: 1.35;
+  margin-bottom: 2.5rem;
+}
+
+.k-choices {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem 4rem;
+}
+
+.k-quest .k-counter-line {
+  margin-top: 2.5rem;
+  font-size: 1.25rem;
+}
+
+/*** Imprint ***/
+.k-imprint section {
+  max-width: 1150px;
+  padding-top: 2rem;
+  padding-bottom: 6rem;
+}
+
+.k-imprint h1 {
+  font-size: clamp(3.5rem, 8vw, 7.5rem);
+}
+
+.k-imprint h2 {
+  font-size: clamp(1.75rem, 3vw, 3rem);
+  margin: 2rem 0 0.25rem;
+}
+
+.k-imprint p {
+  font-size: 1.5rem;
+}
+
+.k-imprint-sub {
+  opacity: 0.6;
+}
+
+/*** Phones ***/
+@media (max-width: 767px) {
+  .k-intro,
+  .k-page-intro { font-size: 1.1rem; }
+  .k-about { padding-top: 3rem; padding-bottom: 3rem; }
+  .k-about p,
+  .k-imprint p { font-size: 1.05rem; }
+  .k-choices { gap: 1rem; }
+}
+
+/* =========================================================
+ * TEXT SIZES (overrides the sizes above)
+ * Change the 100% to make all text bigger or smaller.
+ * ========================================================= */
+html { font-size: 100%; }
+.site-logo-text { font-size: clamp(3.5rem, 7vw, 6rem); }
+#site-navigation .main-menu { font-size: 1.2rem; }
+.k-intro,
+.k-page-intro { font-size: 1.4rem; }
+.k-about h2 { font-size: clamp(2.5rem, 5vw, 5rem); }
+.k-about p { font-size: 1.25rem; }
+.k-quest-intro { font-size: clamp(1.5rem, 3vw, 2.5rem); }
+.k-card-text { font-size: clamp(1.2rem, 2.2vw, 1.8rem); }
+.k-btn { font-size: 1.9rem; }
+.k-hero-name { font-size: clamp(2.5rem, 5vw, 4.5rem); }
+.k-desc { font-size: 1.05rem; }
+.k-pop { font-size: 1rem; }
+.k-pop strong { font-size: 2rem; }
+.k-imprint h1 { font-size: clamp(3rem, 6vw, 5.5rem); }
+.k-imprint h2 { font-size: clamp(1.5rem, 2.5vw, 2.25rem); }
+.k-imprint p { font-size: 1.2rem; }
+
+@media (max-width: 767px) {
+  .k-intro,
+  .k-page-intro,
+  .k-about p,
+  .k-imprint p { font-size: 1rem; }
+  .k-btn { font-size: 1.35rem; }
+  .k-desc { font-size: 0.9rem; }
+  .k-pop { font-size: 0.9rem; }
+  .k-pop strong { font-size: 1.6rem; }
+}
+
+/* center the text blocks */
+.k-intro,
+.k-page-intro,
+.k-about {
+  text-align: center;
+  max-width: 900px;
+}
+
+/* text from the WordPress editor inside the quest card */
+.k-card-text p:last-child { margin-bottom: 0; }
+.k-card-text { margin-bottom: 2.5rem; }
+/* show where keyboard focus is (accessibility) */
+:focus-visible {
+  outline: 3px solid #C0141B;
+  outline-offset: 3px;
+}

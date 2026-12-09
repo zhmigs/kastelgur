@@ -1,0 +1,29 @@
+/*
+ * Header
+ * Desktop: logo left, menu right. Mobile: logo centered, menu below.
+ */
+header {
+  background-color: var(--theme-color-background);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  z-index: 1000;
+  padding: 2.5rem 4.5rem 2rem;
+}
+
+.site-logo-text {
+  font-family: var(--k-font-gothic);
+  font-size: clamp(3.5rem, 7vw, 6rem);
+  line-height: 1;
+  display: block;
+}
+
+@media (max-width: 767px) {
+  header {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1.5rem 1rem 1rem;
+  }
+}

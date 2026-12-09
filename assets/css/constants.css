@@ -1,0 +1,21 @@
+/*
+ * Constants
+ *
+ * Keep colors and reusable theme values here.
+ * Values come from the Kastelgur Figma design.
+ */
+:root {
+  --theme-color-primary: #C0141B;   /* red accent */
+  --theme-color-secondary: #000000; /* ink black */
+  --theme-color-background: #ffffff;
+  --theme-transition: all 0.3s ease-in-out;
+
+  --k-font-gothic: 'Jacquard 24', serif;
+  --k-font-body: 'Inter', system-ui, sans-serif;
+
+  --k-border: 6px solid #000000;
+  --k-border-thin: 4px solid #000000;
+  --k-shadow: 16px 27px 14px rgba(0, 0, 0, 0.29);
+  --k-shadow-small: 8px 14px 10px rgba(0, 0, 0, 0.29);
+  --k-radius-card: 80px;
+}
